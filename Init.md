@@ -2,7 +2,7 @@
 * background
 * Chromium
 * VS Code
-* GIT
+  * GIT
 * eurkey
   * setxkbmap eu
   * setxkbmap se
