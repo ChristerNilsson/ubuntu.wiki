@@ -1,5 +1,6 @@
 * wifi
 * background
+* dock|position|bottom
 * Chromium
 * VS Code
   * GIT
