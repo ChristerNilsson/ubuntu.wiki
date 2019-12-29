@@ -1,7 +1,7 @@
 * wifi
 * background
 * dock|position|bottom
-* Chromium
+* sudo snap install chromium
 * VS Code
   * GIT
 * eurkey
