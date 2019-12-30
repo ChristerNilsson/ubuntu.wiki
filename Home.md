@@ -1,2 +1,2 @@
-[[Init]]
-[[Hemligt]]
+* [[Init]]
+* [[Hemligt]]
