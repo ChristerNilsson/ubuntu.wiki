@@ -1,5 +1,5 @@
 * wifi
-* background
+* https://www.solidbackgrounds.com/black-solid-color-background.html
 * dock|position|bottom
 * sudo snap install chromium
 * VS Code
