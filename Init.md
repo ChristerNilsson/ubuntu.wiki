@@ -5,6 +5,9 @@
 * VS Code
   * GIT
 * eurkey
-  * setxkbmap eu
-  * setxkbmap se
+  * mkdir keyboard
+  * echo "setxkbmap eu" > eu.sh
+  * echo "setxkbmap se" > se.sh
   * Files|Preferences|Behavior|Executable Text files|Run them
+  * chmod +rwx eu.sh
+  * chmod +rwx se.sh
