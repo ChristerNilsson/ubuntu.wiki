@@ -7,3 +7,4 @@
 * eurkey
   * setxkbmap eu
   * setxkbmap se
+  * File|Preferences|Behavior|Executable Text files|Run them
