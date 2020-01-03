@@ -10,5 +10,6 @@ MacMini 8
 NUC 8
 Numa 10
 SIM C
+Steam
 wifi I
 ```
