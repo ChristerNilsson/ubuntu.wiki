@@ -3,7 +3,7 @@ ASUS A
 CPU 7
 gmail 12
 github 12
-HP 12
+HP 8
 iPad B
 Lenovo 12
 MacMini 8
