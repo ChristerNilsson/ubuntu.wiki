@@ -1,5 +1,6 @@
 ```
 ASUS A
+CDON 8
 CPU 7
 gmail 12
 github 12
