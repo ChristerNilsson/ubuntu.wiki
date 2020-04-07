@@ -3,7 +3,7 @@ ASUS A
 CDON 8
 CPU 7
 janchrister.nilsson@gmail.com 12
-jan.christer.nilsson658@gmail.com 
+jan.christer.nilsson658@gmail.com 12
 github 12
 HP 8
 iPad B
