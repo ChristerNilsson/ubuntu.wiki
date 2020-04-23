@@ -14,5 +14,6 @@ NUC 8
 Numa 10
 SIM C
 Steam
+SvD 9
 wifi I
 ```
