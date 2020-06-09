@@ -15,5 +15,6 @@ Numa 10
 SIM C
 Steam
 SvD 9
+Twitter 13
 wifi I
 ```
