@@ -6,6 +6,7 @@ janchrister.nilsson@gmail.com 12
 jan.christer.nilsson658@gmail.com 12
 github 12
 HP 8
+imagiLabs 11
 iPad B
 iTunes 12
 Lenovo 12
