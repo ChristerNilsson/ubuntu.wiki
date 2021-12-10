@@ -2,7 +2,7 @@
 ASUS A
 CDON 8
 CPU 7
-janchrister.nilsson@gmail.com 12
+janchrister.nilsson@gmail.com 14
 jan.christer.nilsson658@gmail.com 12
 noah.a.karlsson@gmail.com T
 github 12
