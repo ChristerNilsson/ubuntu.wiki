@@ -1,5 +1,6 @@
 ```
 ASUS A
+Bokus Dito 7
 CDON 8
 CPU 7
 janchrister.nilsson@gmail.com 14
