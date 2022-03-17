@@ -15,6 +15,7 @@ Lenovo 12
 MacMini 8
 NUC 8
 Numa 10
+Revolut R
 SIM C
 Steam
 SvD 9
