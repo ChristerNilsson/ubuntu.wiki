@@ -6,6 +6,7 @@ CPU 7
 janchrister.nilsson@gmail.com 14
 jan.christer.nilsson658@gmail.com 12
 noah.a.karlsson@gmail.com T
+discord.com 12
 github 12
 HP 8
 imagiLabs 11
