@@ -14,6 +14,7 @@ imagiLabs 11
 iPad B
 iTunes 12
 Lenovo 12
+Lichess 16
 MacMini 8
 NUC 8
 Numa 10
