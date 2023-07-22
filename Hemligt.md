@@ -5,6 +5,7 @@ ASUS A
 Bokus Dito 7
 CDON 8
 CPU 7
+DJI 11
 janchrister.nilsson@gmail.com 14
 jan.christer.nilsson658@gmail.com 12
 noah.a.karlsson@gmail.com T
