@@ -1,6 +1,6 @@
 ```
 Amazon 12
-Apple ID 12
+Apple ID 11
 ASUS A
 Bokus Dito 7
 CDON 8
