@@ -3,6 +3,7 @@ Amazon 12
 Apple ID 11
 ASUS A
 Bokus Dito 7
+Bokus Reader 8
 CDON 8
 CPU 7
 DJI 11
