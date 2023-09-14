@@ -12,7 +12,7 @@ jan.christer.nilsson658@gmail.com 12
 noah.a.karlsson@gmail.com T
 discord.com 12
 github 12
-HP 8
+HP8460 8
 imagiLabs 11
 iPad B
 iTunes 12
@@ -21,6 +21,7 @@ Lichess 16
 MacMini 8
 NUC 8
 Numa 10
+OKT2017 12
 Revolut R
 SIM C
 Steam
