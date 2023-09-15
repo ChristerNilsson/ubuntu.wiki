@@ -1,9 +1,9 @@
 ## Kubuntu KDE
-Skapa boot-usb genom att hämta senaste Kubuntu  
-Överför iso mha BalenaEtcher till usb  
-Sätt in usb i datorn som ska uppdateras  
-Välj eventuellt boot disk  
-Install  
+* Skapa boot-usb genom att hämta senaste Kubuntu  
+* Överför iso mha BalenaEtcher till usb  
+* Sätt in usb i datorn som ska uppdateras  
+* Välj eventuellt boot disk  
+* Install  
 
 ## Installera Chrome
 * https://itsfoss.com/install-chrome-ubuntu/
