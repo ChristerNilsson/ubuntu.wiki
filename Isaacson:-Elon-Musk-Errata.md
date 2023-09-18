@@ -1,7 +1,6 @@
-```
 - == tag bort bindestreck
 + == tag bort radbrytning
-Sida Gamla => Nya
+Sida Gamla => Nya  
 
 387 1018 => 10<sup>18</sup>
 371 födelse-dagsfest
@@ -66,4 +65,3 @@ Sida Gamla => Nya
 658 vän-ner
 659 me-tafor
 712 Innehållsförteckning borde ha sidnummer i en rak kolumn istf slalom
-```
