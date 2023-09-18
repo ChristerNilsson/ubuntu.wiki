@@ -1,6 +1,9 @@
+- == tag bort bindestreck
++ == tag bort radbrytning
 Sida Gamla => Nya
+
 387 1018 => 10<sup>18</sup>
-371 födelse-dagsfest (tag bort bindestreck)
+371 födelse-dagsfest
 376 ca-naveral
 378 även försöker => även om försöket
 382 somma-ren
@@ -50,4 +53,15 @@ Sida Gamla => Nya
 597 ingen-jören
 600 förkun-nade
 601 annonsför-säljningschefen
-613 användning©
+613 användning+en
+618 Twitterfi-lerna
+623 uppmärk+samhet
+626 se+nare
+628 tillfredsställan-de
+641 1018 => 10<sup>18</sup>
+653 program+meringsspråk
+653 ga- laxen => galaxen
+657 ingenjö-rer
+658 vän-ner
+659 me-tafor
+712 Innehållsförteckning borde ha sidnummer i en rak kolumn istf slalom
