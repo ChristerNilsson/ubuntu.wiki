@@ -1,6 +1,5 @@
-minus == tag bort bindestreck
-plus  == tag bort radbrytning  
-
+* minus == tag bort bindestreck
+* plus  == tag bort radbrytning  
 * Sida Gamla => Nya  
 
 * 387 1018 => 10<sup>18</sup>
