@@ -48,7 +48,7 @@
 * 579 kväll+en
 * 579 ho-nom
 * 582 över-levt
-* 582 uppmana_de
+* 582 uppmana+de
 * 584 till+räckligt
 * 597 ingen-jören
 * 600 förkun-nade
