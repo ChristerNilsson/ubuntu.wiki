@@ -1,0 +1,6 @@
+(Per Jägström)
+
+* Datorn med Ubuntu bootade ej
+* mha gparted tog jag bort alla partitioner utom en.
+* Den skapades med msdos (eller gpt) typ ext4 bootbar + /
+* Problemet var efi. Datorn kan inte hantera det.
