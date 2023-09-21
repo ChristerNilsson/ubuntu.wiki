@@ -13,6 +13,7 @@
 * redigera
 * Save As (byt namn)
 * sudo chmod +x test.sh
+* testkör med test.sh
 
 
 
