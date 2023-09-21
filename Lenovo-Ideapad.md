@@ -1,5 +1,7 @@
 ### Hur man går till BIOS
 
+* Serial Number R9ON2JUS
+
 * Settings
 * "Recovery"
 * Recovery Options
