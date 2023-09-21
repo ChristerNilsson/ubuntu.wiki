@@ -1,6 +1,6 @@
 ### modifiera path
 * kate ~/.bashrc
-* export PATH=/home/christer/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+* export PATH="~/local/sbin:~/local/bin:~/sbin:~/bin:/sbin:/bin:~/games:~/local/games:/snap/bin"
 * echo $PATH
 
 ### installera.sh
