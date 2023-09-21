@@ -1,6 +1,6 @@
 ### installera.sh
-* placera i ~/bin
-* properties executable
+* placera i ~/local/bin
+* sudo chmod +x installera.sh
 * kate ~/.bashrc första raden PATH=
 * exekvera med installera.sh 
 
