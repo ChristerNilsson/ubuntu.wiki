@@ -12,10 +12,12 @@ echo $PATH
 * går ej att dubbelklicka
 
 ### nytt script
-* kate ~/local/bin/test.sh
+```kate ~/local/bin/test.sh```
 * redigera
 * Save As (byt namn)
-* sudo chmod +x test.sh
+
+```sudo chmod +x test.sh```
+
 * testkör med test.sh
 
 
