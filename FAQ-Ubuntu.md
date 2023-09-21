@@ -12,7 +12,7 @@ echo $PATH
 * går ej att dubbelklicka
 
 ### nytt script
-* kate /usr/local/bin/test.sh
+* kate ~/local/bin/test.sh
 * redigera
 * Save As (byt namn)
 * sudo chmod +x test.sh
