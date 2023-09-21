@@ -8,3 +8,9 @@
 * export PATH=/home/christer/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
 * echo $PATH
 
+### nytt script
+* kate /usr/local/bin/installera.sh
+* redigera
+* Save As (byt namn)
+
+
