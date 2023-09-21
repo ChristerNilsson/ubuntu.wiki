@@ -9,8 +9,10 @@
 * echo $PATH
 
 ### nytt script
-* kate /usr/local/bin/installera.sh
+* kate /usr/local/bin/test.sh
 * redigera
 * Save As (byt namn)
+* sudo chmod +x test.sh
+
 
 
