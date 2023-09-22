@@ -1,3 +1,3 @@
-Polytopia
-ColorPair
-Mastermind
+* Polytopia
+* ColorPair
+* Mastermind
