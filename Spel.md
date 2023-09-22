@@ -17,7 +17,7 @@
 
 * Schack
   * [Wasa SK](https://wasask.se)
-  * [Svenska Lag](https://svenskalag.se)
+  * [Svenska Lag](https://www.svenskalag.se/wasask)
   * [Bildbanken 2](https://storage.googleapis.com/bildbank2/index.html)
   * [Lichess](https://lichess.org)
   * [Chess](https://chess.com)
