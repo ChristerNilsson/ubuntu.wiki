@@ -11,3 +11,4 @@ Efter några försök hamnade jag här:
 
 * Kvarvarande fel: failed to set xfermode ata2
 * När jag väljer *shutdown* stängs systemet ej av.
+* Uppstart 66 sekunder
