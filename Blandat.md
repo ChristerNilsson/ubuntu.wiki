@@ -9,5 +9,5 @@
 * [Spotify](https://spotify.com)
 * [Google Photos](https://photos.google.com/?pli=1)
 * [Min Karta](https://minkarta.lantmateriet.se/)
-* [YR-Stockholm](https://www.yr.no/nb/s%C3%B8k?q=stockholm)
+* [YR-Stockholm](https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/2-2673730/Sverige/Stockholm/Stockholm/Stockholm)
 
