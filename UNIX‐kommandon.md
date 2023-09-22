@@ -14,22 +14,22 @@ kill
 less
 locate
 ls      visa katalog
-man     manual
+man     man ls
 mkdir   make directory
 more
 mv      move
 ps      show process
-pwd     print working directory
+pwd     /home/christer/Desktop
 rm      remove
 tail    visa sista raderna
 touch   sätt datum på en fil
-top     visa processer
-whereis var finns en fil
-whoami  
+top     visar processer
+whereis whereis games => /usr/local/games
+whoami  christer
 ```
 
 ```
 $PATH   PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/
-$HOME
-$SHELL
+$HOME   HOME=/home/christer
+$SHELL  SHELL=/bin/bash
 ```
