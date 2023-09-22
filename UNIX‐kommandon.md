@@ -9,7 +9,7 @@ env    visa environmentvariabler
 export
 find
 grep  
-head    visa förstaa raderna
+head    visa första raderna
 kill
 less
 locate
