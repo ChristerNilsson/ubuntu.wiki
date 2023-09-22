@@ -1,13 +1,13 @@
-Kalender
-Twitter
-Swebbtube
-SwebbTV
-Youtube
-VladTepes
-Rumble
-Telegram
-Spotify
-Photos
-Min Karta
-YR
+* [](Kalender)
+* [Twitter](x.com)
+* [](Swebbtube)
+* [](SwebbTV)
+* [](Youtube)
+* [](VladTepes)
+* [](Rumble)
+* [](Telegram)
+* [](Spotify)
+* [](Photos)
+* [](Min Karta)
+* [](YR)
 
