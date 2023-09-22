@@ -1,9 +1,9 @@
 ### Media
 ```
-DN
-SvD
-SvT
-SR
+DN.se
+SvD.se
+SvT.se
+SR.se
 Guardian
-NYT
+NYT.com
 ```
