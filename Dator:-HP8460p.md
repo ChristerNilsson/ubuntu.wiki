@@ -1,6 +1,7 @@
 * 2011
 * Kubuntu 22.04
 * 8GB + 128GB
+* Uppstart: 22 sekunder
 
 (Per Jägmalm)
 
