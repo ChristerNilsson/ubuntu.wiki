@@ -5,6 +5,6 @@
 * Schack
   * [Wasa SK](https://wasask.se)
   * [Svenska Lag](https://svenskalag.se)
-  * [Bildbanken 2]()
+  * [Bildbanken 2](https://storage.googleapis.com/bildbank2/index.html)
   * [Lichess](https://lichess.org)
   * [Chess](https://chess.com)
