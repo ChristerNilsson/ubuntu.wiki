@@ -1,5 +1,3 @@
-* [Vilka spel kan denna dator köra?](https://www.systemrequirementslab.com/cyri-score/?minpassonly=1&rec-all=1)
-* [Polytopia](https://polytopia.io)
 * [CarPark](https://christernilsson.github.io/Lab/2019/055-CarPark) (mellanslag)
 * [ColorPair](https://christernilsson.github.io/ColorPair/index.html?pattern=05af)
 * [Kalaha](https://christernilsson.github.io/Lab/2019/118-Kalaha)
@@ -22,3 +20,5 @@
   * [Lichess](https://lichess.org)
   * [Chess](https://chess.com)
 
+* [Vilka spel kan denna dator köra?](https://www.systemrequirementslab.com/cyri-score/?minpassonly=1&rec-all=1)
+* [Polytopia](https://polytopia.io)
