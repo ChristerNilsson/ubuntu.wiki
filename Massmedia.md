@@ -1,7 +1,7 @@
 ### Media
-[DN.se]()  
-[SvD.se]()  
-[SvT.se]()  
-[SR.se]()  
-[Guardian]()    
-[NYT.com]()    
+[DN.se](https://dn.se)  
+[SvD.se](https://svd.se)  
+[SvT.se](https://svt.se)  
+[SR.se](https://sr.se)  
+[Guardian](https://)    
+[NYT.com](https://nyt.com)    
