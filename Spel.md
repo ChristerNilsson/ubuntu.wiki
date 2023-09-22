@@ -3,8 +3,8 @@
 * [ColorPair]()
 * [Mastermind]()
 * Schack
-  * [Wasa SK]()
-  * [Svenska Lag]()
+  * [Wasa SK](https://wasask.se)
+  * [Svenska Lag](https://svenskalag.se)
   * [Bildbanken 2]()
-  * [Lichess]()
+  * [Lichess](https://lichess.org)
   * [Chess](https://chess.com)
