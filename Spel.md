@@ -7,4 +7,4 @@
   * [Svenska Lag]()
   * [Bildbanken 2]()
   * [Lichess]()
-  * [Chess](chess.com)
+  * [Chess](https://chess.com)
