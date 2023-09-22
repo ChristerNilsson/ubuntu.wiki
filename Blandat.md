@@ -1,4 +1,5 @@
 * [Kalender](https://Kalender)
+* [Feedly](https://feedly.com/i/my)
 * [Twitter](https://x.com)
 * [SwebbTV](https://swebbtv.se/)
 * [SwebbTube](https://Swebbtube)
