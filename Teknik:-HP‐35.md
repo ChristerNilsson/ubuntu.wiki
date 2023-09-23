@@ -1,0 +1,7 @@
+[HP35 simulator](https://neil.fraser.name/software/hp-35)
+[Odhner](http://retrocalculators.com/golden-odhner.htm)
+[Download](http://www.hp.com/sbso/product/calculators-emulators/HP_35s_Virtual_Calculator_2012_12_10.zip)
+[HP16 simulator](https://stendec.io/ctb/rpn_prog.html)
+[Mikrokod](https://nonpareil.brouhaha.com/microcode_simulation.pdf)
+[Algoritmer](http://www.hp.com/hpinfo/abouthp/histnfacts/museum/personalsystems/0023/other/0023hpjournal03.pdf)
+[Emulatorer](http://www.teenix.org)
