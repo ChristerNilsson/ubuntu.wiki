@@ -26,6 +26,7 @@ Revolut R
 SIM C
 Steam
 SvD 9
+Svenska Lag (jannil632) 12
 Twitter 13
 wifi I
 ```
