@@ -22,4 +22,6 @@
   * [Chess](https://chess.com)
 
 * [Vilka spel kan denna dator köra?](https://www.systemrequirementslab.com/cyri-score/?minpassonly=1&rec-all=1)
+* Spel som farfar INTE gjort!
+* [Blastar](https://blastar-1984.appspot.com)
 * [Polytopia](https://polytopia.io)
