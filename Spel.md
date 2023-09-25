@@ -14,16 +14,10 @@
 * [CarPark](https://christernilsson.github.io/Lab/2019/055-CarPark) (mellanslag)
 * [Taiwanese Remainder](https://christernilsson.github.io/Lab/2018/028-TaiwaneseRemainder)
 
-* Schack
-  * [Wasa SK](https://wasask.se)
-  * [Svenska Lag](https://www.svenskalag.se/wasask)
-  * [Bildbanken 2](https://storage.googleapis.com/bildbank2/index.html)
-  * [Lichess](https://lichess.org)
-  * [Chess](https://chess.com)
-
 * [Vilka spel kan denna dator köra?](https://www.systemrequirementslab.com/cyri-score/?minpassonly=1&rec-all=1)
+
 ### Spel som farfar INTE gjort!
-* [Blastar](https://blastar-1984.appspot.com) (Elon Jobs)
-* [Breakout](https://elgoog.im/breakout/) Steve Jobs + Steve Wozniak (Apple)
-* [Christmas Chopping](http://game.notch.net/christmaschopping/) Markus Persson (Minecraft)
-* [Polytopia](https://polytopia.io)
+* [Blastar](https://blastar-1984.appspot.com) (Elon Jobs, Sydafrika)
+* [Breakout](https://elgoog.im/breakout/) Steve Jobs + Steve Wozniak (Apple, Kalifornien)
+* [Christmas Chopping](http://game.notch.net/christmaschopping/) Markus Persson (Stockholm, Minecraft)
+* [Polytopia](https://polytopia.io) (Två bröder från Stockholm)
