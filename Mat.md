@@ -1,3 +1,4 @@
+BORT!
 [Gårdsnära](https://www.gardsnara.se) håller reda på intressanta gårdar.  
 
 * Gröna Gårdar
