@@ -1,3 +1,4 @@
+BORT!
 ```
 12 | Batteri
 14 | Batteriladdare
