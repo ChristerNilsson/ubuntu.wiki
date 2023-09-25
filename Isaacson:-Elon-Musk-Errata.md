@@ -1,3 +1,4 @@
+BORT!
 * minus == tag bort bindestreck
 * plus  == tag bort radbrytning  
 * Sida Gamla => Nya  
