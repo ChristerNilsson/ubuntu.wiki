@@ -18,7 +18,7 @@
 
 * [Vilka spel kan denna dator köra?](https://www.systemrequirementslab.com/cyri-score/?minpassonly=1&rec-all=1)
 
-### Spel som farfar INTE gjort!
+### Spel som **rfar INTE gjort!
 * [Blastar](https://blastar-1984.appspot.com) (Elon Jobs, Sydafrika)
 * [Breakout](https://elgoog.im/breakout/) Steve Jobs + Steve Wozniak (Apple, Kalifornien)
 * [Christmas Chopping](http://game.notch.net/christmaschopping/) Markus Persson (Stockholm, Minecraft)
