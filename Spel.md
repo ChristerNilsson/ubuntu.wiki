@@ -4,6 +4,7 @@
 * [Stardodge](https://christernilsson.github.io/StarDodge)
 * [Fyra i rad](https://christernilsson.github.io/Lab/2018/088-FourInARow)
 * [Twins](https://christernilsson.github.io/Lab/2018/049-Twins)
+* [Twins2](https://christernilsson.github.io/Lab/2025/016-Twins2)
 * [Kalaha](https://christernilsson.github.io/Lab/2019/118-Kalaha)
 * [Connect 4](https://christernilsson.github.io/Lab/2018/090-Connect4-MCTS)
 * [2048](https://christernilsson.github.io/Lab/2019/021-2048) (piltangenter)
