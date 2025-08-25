@@ -1,2 +1,0 @@
-BORT!
-* Gröna Gårdar
