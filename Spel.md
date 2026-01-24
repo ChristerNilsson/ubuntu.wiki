@@ -1,6 +1,6 @@
 ### [High Score](https://docs.google.com/spreadsheets/d/1mIL3EKE6eBBq01ZHblK3ET6YVall-6aGpLAbX7fI9Ic/edit?usp=sharing)
 
-* [Imagilab till Anouk](https://christernilsson.github.io/Lab/2026/007-imagilabs)
+* [Imagilab till Anouk](https://christernilsson.github.io/2026/007-imagilabs)
 * [ColorPair](https://christernilsson.github.io/ColorPair?pattern=05af)
 * [Stardodge](https://christernilsson.github.io/StarDodge)
 * [Fyra i rad](https://christernilsson.github.io/Lab/2018/088-FourInARow)
