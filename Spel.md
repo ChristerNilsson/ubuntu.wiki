@@ -13,7 +13,7 @@
 * [Mastermind 1296](https://christernilsson.github.io/2023/036-knuth-mastermind_1296)
 * [Mastermind 5040](https://christernilsson.github.io/2023/037-knuth-mastermind_5040)
 * [Lettero](https://christernilsson.github.io/Lab/2017/136-Lettero)
-* [Shortcut](https://christernilsson.github.io/2026/132-Shortcut-codex/)
+* [Shortcut](https://christernilsson.github.io/2026/132-Shortcut-codex/) [2D](https://christernilsson.github.io/2026/134-2D-shortcut-codex)
 * [p5Complex](https://christernilsson.github.io/p5Complex)
 * [CarPark](https://christernilsson.github.io/Lab/2019/055-CarPark) (mellanslag)
 * [Taiwanese Remainder](https://christernilsson.github.io/Lab/2018/028-TaiwaneseRemainder)
