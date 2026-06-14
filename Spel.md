@@ -7,7 +7,7 @@
 * [Twins](https://christernilsson.github.io/Lab/2018/049-Twins)
 * [Twins2](https://christernilsson.github.io/2025/016-Twins2)
 * [Kalaha](https://christernilsson.github.io/Lab/2019/118-Kalaha)
-* [Connect 4](https://christernilsson.github.io/Lab/2018/090-Connect4-MCTS)
+* [Connect 4](https://christernilsson.github.io/Connect4-MCTS)
 * [2048](https://christernilsson.github.io/Lab/2019/021-2048) (piltangenter)
 * [Generalens Tidsfördriv](https://christernilsson.github.io/Lab/2018/056-GeneralensTidsfördriv)
 * [Mastermind 1296](https://christernilsson.github.io/2023/036-knuth-mastermind_1296)
