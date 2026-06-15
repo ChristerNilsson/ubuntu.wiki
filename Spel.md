@@ -1,11 +1,11 @@
-### [High Score](https://docs.google.com/spreadsheets/d/1mIL3EKE6eBBq01ZHblK3ET6YVall-6aGpLAbX7fI9Ic/edit?usp=sharing)
-
-* [Imagilab till Anouk](https://christernilsson.github.io/2026/007-imagilabs) [webapp](https://imagilabs-webapp-test.herokuapp.com/app/explore)
+* [Blossomspelet](https://christernilsson.github.io/Blossomspelet)
+* [Shortcut](https://christernilsson.github.io/2026/132-Shortcut-codex/) [2D](https://christernilsson.github.io/2026/134-2D-shortcut-codex)
 * [ColorPair](https://christernilsson.github.io/ColorPair?pattern=05af)
 * [Stardodge](https://christernilsson.github.io/StarDodge)
 * [Fyra i rad](https://christernilsson.github.io/Lab/2018/088-FourInARow)
 * [Twins](https://christernilsson.github.io/Lab/2018/049-Twins)
 * [Twins2](https://christernilsson.github.io/2025/016-Twins2)
+* [CarPark](https://christernilsson.github.io/Lab/2019/055-CarPark) (mellanslag)
 * [Kalaha](https://christernilsson.github.io/Lab/2019/118-Kalaha)
 * [Connect 4](https://christernilsson.github.io/Connect4-MCTS)
 * [2048](https://christernilsson.github.io/Lab/2019/021-2048) (piltangenter)
@@ -13,15 +13,5 @@
 * [Mastermind 1296](https://christernilsson.github.io/2023/036-knuth-mastermind_1296)
 * [Mastermind 5040](https://christernilsson.github.io/2023/037-knuth-mastermind_5040)
 * [Lettero](https://christernilsson.github.io/Lab/2017/136-Lettero)
-* [Shortcut](https://christernilsson.github.io/2026/132-Shortcut-codex/) [2D](https://christernilsson.github.io/2026/134-2D-shortcut-codex)
 * [p5Complex](https://christernilsson.github.io/p5Complex)
-* [CarPark](https://christernilsson.github.io/Lab/2019/055-CarPark) (mellanslag)
 * [Taiwanese Remainder](https://christernilsson.github.io/Lab/2018/028-TaiwaneseRemainder)
-
-* [Vilka spel kan denna dator köra?](https://www.systemrequirementslab.com/cyri-score/?minpassonly=1&rec-all=1)
-
-### Spel som **rfar INTE gjort!
-* [Blastar](https://blastar-1984.appspot.com) (Elon Jobs, Sydafrika)
-* [Breakout](https://elgoog.im/breakout/) Steve Jobs + Steve Wozniak (Apple, Kalifornien)
-* [Christmas Chopping](http://game.notch.net/christmaschopping/) Markus Persson (Stockholm, Minecraft)
-* [Polytopia](https://polytopia.io) (Två bröder från Stockholm)
