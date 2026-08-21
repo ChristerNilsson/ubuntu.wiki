@@ -1,5 +1,13 @@
 Detta gäller member.chess.se
 
+### Tag med till Salongerna
+
+* Mini-PC + Kragg
+* Kbd + Mus
+* Kabel ?
+* Styva ark till skrivaren
+* Schackprotokoll
+
 ### Dukning
 
 1. Sortera skyltarna enligt bordslistan
