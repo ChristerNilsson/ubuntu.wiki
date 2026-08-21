@@ -2,9 +2,9 @@ Detta gäller member.chess.se
 
 ### Länkar
 
-* [Inbjudan]()
-* [Anmälan]()
-* [Anmälda]()
+* [Inbjudan](https://docs.google.com/document/d/1MkWG_mYFsEaM56QURX9sF2JKdAGltOsQVXhWHjLOiuk/edit?tab=t.0)
+* [Anmälan](https://member.schack.se/turnering/7071/anmalan)
+* [Anmälda](https://member.schack.se/ShowTournamentServlet?id=19069)
 
 ### Tag med till Salongerna
 
