@@ -1,5 +1,15 @@
 Detta gäller member.chess.se
 
+### To Do
+
+* Är lokalen bokad?
+* Finns bemanning till kafeet?
+* Aug 24 - Massmail till Distriktet (Sandbom)
+* Aug 27 - Massmail till Klubben
+* Aug 27 - Kolla att FIDE reggat turneringen
+* Sep 02 - Nycklar från Dan Israel
+* Sep 02 - Skriv ut namnskyltar
+
 ### Länkar
 
 * [Inbjudan](https://docs.google.com/document/d/1MkWG_mYFsEaM56QURX9sF2JKdAGltOsQVXhWHjLOiuk/edit?tab=t.0)
@@ -11,7 +21,7 @@ Detta gäller member.chess.se
 * Mini-PC + Kragg
 * Kbd + Mus
 * Kabel ?
-* Styva ark till skrivaren
+* Gröna ark till skrivaren
 * Schackprotokoll
 
 ### Dukning
