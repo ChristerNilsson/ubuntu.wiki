@@ -2,7 +2,7 @@ Detta gäller member.chess.se
 
 ### Dukning
 
-1. [Sortera](sortering) skyltarna enligt bordslistan
+1. Sortera skyltarna enligt bordslistan
 2. Lägg ut bordsnummer
 3. Placera ut skyltarna enligt bordslistan. Obs Vit-Svart
 4. Ställ klockorna på #17
@@ -77,10 +77,6 @@ OK
 
 [Länk]()
  
-
-
-
-
 ### Spara och skriv ut.
 
 Skriv ut Ställning och Bordslista
@@ -99,12 +95,4 @@ Skriv ut Ställning och Bordslista
 [Deltagarlista (för deltagarna)](https://docs.google.com/spreadsheets/d/1a0WsZ3VMIfdtGnJ8je8hE8GKW1EL8oZxtDBgjDTUghI/edit?gid=1744888930#gid=1744888930)
 
 [Deltagarlista (för ledarna)](https://docs.google.com/spreadsheets/d/1Sl9-PBjsJ-vhOB6BLbXhPSB_GdNzLPDzUgQySkccxi4/edit?gid=1744888930#gid=1744888930)
-
-### Namnskyltar
-
-[PDF](Namnskyltar.pdf)
-
-[Källkod](https://github.com/ChristerNilsson/2026/tree/main/003-namnskyltar)
-
-[Sortering](sortering)
 
