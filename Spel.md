@@ -1,4 +1,4 @@
-
+* [Knights Tour](https://christernilsson.github.io/2026/152-knights-tour/)
 * [RPN Game](https://christernilsson.github.io/2026/143-PrimeClimb/)
 * [Ordleken](https://christernilsson.github.io/2026/136-ordleken)
 * [Blossomspelet](https://christernilsson.github.io/Blossomspelet)
