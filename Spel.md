@@ -17,4 +17,4 @@
 * [Mastermind 5040](https://christernilsson.github.io/2023/037-knuth-mastermind_5040)
 * [Lettero](https://christernilsson.github.io/Lab/2017/136-Lettero)
 * [p5Complex](https://christernilsson.github.io/p5Complex)
-* [Taiwanese Remainder](https://christernilsson.github.io/Lab/2018/028-TaiwaneseRemainder)
+* [Taiwanese Remainder](https://christernilsson.github.io/TaiwaneseRemainder)
